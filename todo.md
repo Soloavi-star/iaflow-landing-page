@@ -21,17 +21,17 @@
 - [x] Implémenter la preuve sociale dynamique (compteur de membres)
 
 ### Phase 5: Configuration et intégration du chatbot Tidio
-- [ ] Créer le compte Tidio et configurer le chatbot avec les FAQ et le scénario Entrepreneur/Rêveur
-- [ ] Intégrer le code du chatbot Tidio dans la landing page
+- [x] Créer le compte Tidio et configurer le chatbot avec les FAQ et le scénario Entrepreneur/Rêveur
+- [x] Intégrer le code du chatbot Tidio dans la landing page
 
 ### Phase 6: Déploiement sur GitHub Pages et tests complets
-- [ ] Préparer le dépôt pour GitHub Pages
-- [ ] Déployer la landing page sur GitHub Pages
-- [ ] Effectuer des tests complets sur différents appareils et navigateurs
+- [x] Préparer le dépôt pour GitHub Pages
+- [x] Déployer la landing page sur GitHub Pages
+- [x] Effectuer des tests complets sur différents appareils et navigateurs
 
 ### Phase 7: Livraison finale et documentation pour le client
-- [ ] Fournir le lien de la landing page fonctionnelle
-- [ ] Fournir le lien vers le fichier leads.json
-- [ ] Fournir les accès aux plateformes (Tidio, GitHub) si nécessaire
-- [ ] Rédiger une documentation simple pour la gestion future
+- [x] Fournir le lien de la landing page fonctionnelle
+- [x] Fournir le lien vers le fichier leads.json
+- [x] Fournir les accès aux plateformes (Tidio, GitHub) si nécessaire
+- [x] Rédiger une documentation simple pour la gestion future
 
