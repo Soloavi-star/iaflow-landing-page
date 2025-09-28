@@ -1,0 +1,502 @@
+/* Reset et base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #1A1A1A;
+    color: #FFFFFF;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+.header {
+    position: relative;
+    width: 100%;
+    background-color: #1A1A1A;
+    padding-bottom: 100px; /* Espace pour la photo de profil */
+}
+
+.header-banner-container {
+    position: relative;
+    width: 100%;
+    height: 250px; /* Hauteur de la bannière */
+    overflow: hidden;
+}
+
+.header-banner {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.header-content-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.logo-and-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.brand-name {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #9F7AEA;
+}
+
+.profile-photo {
+    position: absolute;
+    bottom: -75px; /* Ajuster pour positionner au centre sous la bannière */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #1A1A1A; /* Bordure pour contraster avec la bannière */
+    object-fit: cover;
+    z-index: 10;
+}
+
+/* Hero Section */
+.hero {
+    padding: 120px 0 80px;
+    text-align: center;
+    background-color: #1A1A1A;
+    position: relative;
+    z-index: 5; /* Pour être au-dessus de la photo de profil */
+}
+
+.hero-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 800;
+    color: #9F7AEA;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.highlight {
+    color: #FF4D6D;
+}
+
+.hero-subtitle {
+    font-size: 1.3rem;
+    margin-bottom: 40px;
+    color: #FFFFFF;
+    font-weight: 500;
+}
+
+/* Sections */
+.section {
+    padding: 80px 0;
+}
+
+.section:nth-of-type(even) {
+    background-color: #1A1A1A;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #9F7AEA;
+    text-align: center;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, #FF4D6D, #9F7AEA);
+    border-radius: 2px;
+}
+
+/* About Section */
+.about-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.about-text {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: #FFFFFF;
+    line-height: 1.8;
+}
+
+.truth-telling {
+    background: rgba(159, 122, 234, 0.1);
+    padding: 25px;
+    border-radius: 15px;
+    border-left: 4px solid #FF4D6D;
+    margin-top: 30px;
+    text-align: left;
+}
+
+.truth-telling strong {
+    color: #FF4D6D;
+}
+
+/* Offer Section */
+.offer-description {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.offer-points {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.offer-points h3 {
+    font-size: 1.8rem;
+    color: #9F7AEA;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.offer-points ul {
+    list-style: none;
+    padding: 0;
+}
+
+.offer-points li {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border-left: 3px solid #FF4D6D;
+    font-size: 1rem;
+}
+
+/* Community Section */
+.community {
+    text-align: center;
+}
+
+.community-text {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    line-height: 1.8;
+}
+
+.social-proof {
+    margin-bottom: 40px;
+}
+
+.social-proof-text {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #9F7AEA;
+}
+
+#member-count {
+    color: #FF4D6D;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+/* Buttons */
+.btn {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #FF4D6D, #9F7AEA);
+    color: #FFFFFF;
+    box-shadow: 0 10px 30px rgba(255, 77, 109, 0.3);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px rgba(255, 77, 109, 0.4);
+}
+
+.btn-large {
+    padding: 20px 40px;
+    font-size: 18px;
+}
+
+.btn-primary.btn-full {
+    width: 100%;
+    max-width: 400px; /* Limiter la largeur du bouton dans le formulaire */
+    margin: 20px auto 0;
+    display: block;
+}
+
+/* Contact Section */
+.contact-intro {
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.social-links a {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.social-links a:hover {
+    transform: translateY(-5px);
+}
+
+.social-links img {
+    width: 40px;
+    height: 40px;
+    filter: invert(100%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(100%) contrast(100%); /* Blanc par défaut */
+}
+
+.social-links a[aria-label="Facebook"] img { filter: invert(36%) sepia(97%) saturate(1476%) hue-rotate(200deg) brightness(101%) contrast(101%); } /* Bleu Facebook */
+.social-links a[aria-label="Instagram"] img { filter: invert(17%) sepia(90%) saturate(3073%) hue-rotate(328deg) brightness(98%) contrast(93%); } /* Rose/Orange Instagram */
+.social-links a[aria-label="LinkedIn"] img { filter: invert(39%) sepia(70%) saturate(2000%) hue-rotate(170deg) brightness(99%) contrast(99%); } /* Bleu LinkedIn */
+.social-links a[aria-label="Email"] img { filter: invert(40%) sepia(90%) saturate(1000%) hue-rotate(350deg) brightness(100%) contrast(100%); } /* Rouge Gmail */
+
+/* Footer */
+.footer {
+    background-color: #000000;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 30px 0;
+    font-size: 0.9rem;
+}
+
+/* Modal (Formulaire de capture de leads) */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 10000; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgba(0,0,0,0.8); /* Black w/ opacity */
+    backdrop-filter: blur(5px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background-color: #1A1A1A;
+    margin: auto;
+    padding: 40px;
+    border: 1px solid #9F7AEA;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.modal-content h2 {
+    color: #9F7AEA;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+.close-button {
+    color: #FFFFFF;
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    font-size: 35px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: #FF4D6D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #9F7AEA;
+    font-weight: 500;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #9F7AEA;
+    border-radius: 8px;
+    background-color: #2A2A2A;
+    color: #FFFFFF;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="email"]:focus,
+.form-group input[type="tel"]:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #FF4D6D;
+    box-shadow: 0 0 0 3px rgba(255, 77, 109, 0.3);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .header-content-overlay {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 15px;
+    }
+
+    .logo-and-title {
+        margin-bottom: 10px;
+    }
+
+    .brand-name {
+        font-size: 1.8rem;
+    }
+
+    .profile-photo {
+        position: static;
+        transform: none;
+        margin-top: 20px;
+    }
+
+    .hero-title {
+        font-size: clamp(2rem, 6vw, 3.5rem);
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .offer-points,
+    .community-benefits {
+        grid-template-columns: 1fr;
+    }
+
+    .social-links {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .modal-content {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .brand-name {
+        font-size: 1.5rem;
+    }
+
+    .logo {
+        width: 50px;
+        height: 50px;
+    }
+
+    .profile-photo {
+        width: 120px;
+        height: 120px;
+    }
+
+    .hero-title {
+        font-size: clamp(1.8rem, 7vw, 3rem);
+    }
+
+    .hero-subtitle {
+        font-size: 0.9rem;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .btn {
+        font-size: 14px;
+        padding: 12px 25px;
+    }
+
+    .btn-large {
+        font-size: 16px;
+        padding: 15px 30px;
+    }
+
+    .social-links img {
+        width: 35px;
+        height: 35px;
+    }
+}
+
+

@@ -3,32 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IAflow by Michael - L'IA fait le sale boulot → toi tu fais le chiffre</title>
-    <meta name="description" content="Rejoignez la communauté IAflow by Michael. Automatisation avec l'IA pour entrepreneurs et formation pour rêveurs. Scalez votre business avec l'intelligence artificielle.">
+    <title>IAflow : L'IA fait le sale boulot → toi tu fais le chiffre</title>
+    <meta name="description" content="IAflow by Michael, entrepreneur digital. J'aide les entrepreneurs et rêveurs à scaler avec l'IA. Automatisation, formation et communauté.">
     
     <!-- Google Fonts - Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     
     <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
     
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
 </head>
 <body>
     <!-- Header -->
     <header class="header">
-        <div class="container">
-            <div class="logo-container">
-                <img src="logo.png" alt="IAflow Logo" class="logo">
-                <span class="brand-name">IAflow by Michael</span>
+        <div class="header-banner-container">
+            <img src="assets/images/banner.png" alt="Bannière IAflow" class="header-banner">
+            <div class="header-content-overlay">
+                <div class="logo-and-title">
+                    <img src="assets/images/logo.png" alt="IAflow Logo" class="logo">
+                    <span class="brand-name">IAflow by Michael</span>
+                </div>
+                <img src="assets/images/profile.png" alt="Michael N'GUESSAN" class="profile-photo">
             </div>
-            <nav class="nav">
-                <a href="#about" class="nav-link">À Propos</a>
-                <a href="#services" class="nav-link">Services</a>
-                <a href="#community" class="nav-link">Communauté</a>
-                <a href="#contact" class="nav-link">Contact</a>
-            </nav>
         </div>
     </header>
 
@@ -37,162 +37,84 @@
         <div class="container">
             <div class="hero-content">
                 <h1 class="hero-title">
-                    🚀 L'IA fait le <span class="highlight">sale boulot</span> → toi tu fais le <span class="highlight">chiffre</span>
+                    🚀 L’IA fait le <span class="highlight">sale boulot</span> → toi tu fais le <span class="highlight">chiffre</span>
                 </h1>
                 <p class="hero-subtitle">
                     🔥 Des visuels qui arrêtent le scroll<br>
-                    📈 J'aide entrepreneurs & rêveurs à scaler
+                    📈 J’aide entrepreneurs & rêveurs à scaler
                 </p>
-                <div class="hero-buttons">
-                    <button class="btn btn-primary" onclick="openJoinForm()">Rejoindre la Communauté</button>
-                    <button class="btn btn-secondary" onclick="openChatbot()">Poser une Question</button>
-                </div>
             </div>
         </div>
     </section>
 
     <!-- About Section -->
-    <section id="about" class="about">
+    <section id="about" class="about section">
         <div class="container">
-            <h2 class="section-title">À Propos de IAflow by Michael</h2>
+            <h2 class="section-title">À Propos d'IAflow</h2>
             <div class="about-content">
-                <div class="about-text">
-                    <h3 class="about-subtitle">La vérité brute sur l'entrepreneuriat en Afrique</h3>
-                    <p>
-                        Je suis Michael, jeune entrepreneur ivoirien passionné par l'intelligence artificielle. 
-                        J'ai découvert que beaucoup d'entrepreneurs africains perdent un temps précieux sur des tâches répétitives 
-                        qui pourraient être automatisées. Pendant ce temps, leurs concurrents qui maîtrisent l'IA prennent de l'avance.
-                    </p>
-                    <p>
-                        C'est pourquoi j'ai créé IAflow : pour démocratiser l'accès à l'automatisation intelligente 
-                        et permettre à chaque entrepreneur de se concentrer sur ce qui compte vraiment - développer son business 
-                        et générer du chiffre d'affaires.
-                    </p>
-                    <p class="truth-telling">
-                        <strong>Ma mission :</strong> Transformer les entrepreneurs en machines à cash grâce à l'IA, 
-                        et donner aux rêveurs les clés pour créer leur propre empire numérique.
-                    </p>
-                </div>
+                <p class="about-text">
+                    IAflow by Michael, jeune entrepreneur africain de nationalité ivoirienne, est votre partenaire stratégique pour maîtriser l'Intelligence Artificielle. Ma mission est d'aider les entrepreneurs à automatiser leurs workflows business en ligne pour se libérer du temps précieux, et d'apprendre aux rêveurs à utiliser l'IA pour trouver leurs propres chemins et créer de nouvelles opportunités. Mon approche est **Smart, Discrète et Respectée**, axée sur des solutions concrètes et à forte valeur ajoutée.
+                </p>
+                <p class="truth-telling">
+                    <strong>Truth-telling :</strong> Dans un monde en constante évolution, l'IA n'est plus une option, c'est une nécessité. Je suis là pour vous montrer comment transformer cette nécessité en votre plus grand avantage compétitif, en vous libérant des tâches répétitives pour vous concentrer sur la croissance et l'innovation.
+                </p>
             </div>
         </div>
     </section>
 
-    <!-- Services Section -->
-    <section id="services" class="services">
+    <!-- Offer Section -->
+    <section id="offer" class="offer section">
         <div class="container">
-            <h2 class="section-title">Mes Services</h2>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">🤖</div>
-                    <h3 class="service-title">Pour les Entrepreneurs</h3>
-                    <p class="service-description">
-                        Automatisation complète de vos workflows business : réseaux sociaux, 
-                        service client, ventes, réponses aux commentaires. Libérez-vous du temps 
-                        pour vous concentrer sur la croissance.
-                    </p>
-                    <ul class="service-features">
-                        <li>Automatisation des réseaux sociaux</li>
-                        <li>Agents IA pour le service client</li>
-                        <li>Automatisation des ventes</li>
-                        <li>Sites web intelligents</li>
-                        <li>Intégration WhatsApp Business</li>
-                    </ul>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">🎯</div>
-                    <h3 class="service-title">Pour les Rêveurs</h3>
-                    <p class="service-description">
-                        Formation complète à l'utilisation de l'IA pour créer votre propre business. 
-                        Apprenez à identifier les opportunités et à construire des solutions qui répondent 
-                        aux vrais besoins du marché.
-                    </p>
-                    <ul class="service-features">
-                        <li>Formation IA de A à Z</li>
-                        <li>Identification d'opportunités business</li>
-                        <li>Création de solutions sur mesure</li>
-                        <li>Accompagnement personnalisé</li>
-                        <li>Accès à la communauté d'entraide</li>
-                    </ul>
-                </div>
+            <h2 class="section-title">Mon Offre : Scaler avec l'IA</h2>
+            <p class="offer-description">
+                Je vous accompagne pour transformer votre manière de travailler et de créer de la valeur grâce à l'IA. Que vous soyez un entrepreneur cherchant à optimiser vos opérations ou un rêveur désireux d'explorer de nouveaux horizons, IAflow a la solution.
+            </p>
+            <div class="offer-points">
+                <h3>Pour les Entrepreneurs : Automatisation Avancée</h3>
+                <ul>
+                    <li>Automatisation des pages sociales (service client, ventes, réponses aux commentaires et plus encore)</li>
+                    <li>Création de sites web intelligents avec IA</li>
+                    <li>Optimisation des interactions WhatsApp via agents IA</li>
+                    <li>Développement de solutions sur mesure répondant à des besoins spécifiques du marché</li>
+                </ul>
+                <h3>Pour les Rêveurs : Formation et Développement</h3>
+                <ul>
+                    <li>Formations complètes à l'utilisation de l'IA pour développer de nouvelles compétences</li>
+                    <li>Accompagnement pour identifier et créer votre propre business basé sur l'IA</li>
+                    <li>Apprentissage des méthodes pour scaler et innover avec l'Intelligence Artificielle</li>
+                </ul>
             </div>
         </div>
     </section>
 
     <!-- Community Section -->
-    <section id="community" class="community">
+    <section id="community" class="community section">
         <div class="container">
             <h2 class="section-title">Rejoignez la Communauté IAflow</h2>
-            <div class="community-content">
-                <p class="community-description">
-                    Un cercle exclusif d'entrepreneurs et de passionnés d'IA qui créent, apprennent et s'entraident. 
-                    Découvrez comment j'utilise l'IA pour créer des solutions sur mesure qui répondent aux vrais besoins du marché.
+            <p class="community-text">
+                Notre communauté est un cercle d'entrepreneurs et de passionnés par l'IA, créé pour apprendre, s'entraider et innover ensemble. J'y partagerai mes méthodes et mes découvertes pour créer des solutions sur mesure qui répondent à de réels besoins du marché, vous permettant ainsi de développer et de scaler votre propre business.
+            </p>
+            <div class="social-proof">
+                <p class="social-proof-text">
+                    Actuellement, <span id="member-count">0</span> entrepreneurs et créateurs construisent leur futur avec l'IA au sein de la communauté IAflow.
                 </p>
-                <div class="community-benefits">
-                    <div class="benefit">
-                        <span class="benefit-icon">💡</span>
-                        <span>Partage d'astuces exclusives</span>
-                    </div>
-                    <div class="benefit">
-                        <span class="benefit-icon">🤝</span>
-                        <span>Entraide entre membres</span>
-                    </div>
-                    <div class="benefit">
-                        <span class="benefit-icon">🚀</span>
-                        <span>Opportunités de collaboration</span>
-                    </div>
-                    <div class="benefit">
-                        <span class="benefit-icon">📚</span>
-                        <span>Ressources et formations</span>
-                    </div>
-                </div>
-                <button class="btn btn-primary btn-large" onclick="openJoinForm()">
-                    Rejoindre Maintenant
-                </button>
             </div>
+            <button id="join-community-btn" class="btn btn-primary btn-large">Diagnostiquez le Potentiel IA de votre Business en 2 Minutes. Recevez votre Feuille de Route Personnalisée et Rejoignez la Communauté.</button>
         </div>
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="contact">
+    <section id="contact" class="contact section">
         <div class="container">
-            <h2 class="section-title">Me Contacter</h2>
-            <div class="contact-grid">
-                <div class="contact-item">
-                    <span class="contact-icon">📧</span>
-                    <div>
-                        <h4>Email</h4>
-                        <a href="mailto:iaflow.michael@gmail.com">iaflow.michael@gmail.com</a>
-                    </div>
-                </div>
-                <div class="contact-item">
-                    <span class="contact-icon">📱</span>
-                    <div>
-                        <h4>WhatsApp / Téléphone</h4>
-                        <a href="tel:+2250564913103">+225 0564913103</a>
-                    </div>
-                </div>
-                <div class="contact-item">
-                    <span class="contact-icon">📘</span>
-                    <div>
-                        <h4>Facebook</h4>
-                        <a href="https://facebook.com/IAflowbyMichael" target="_blank">@IAflow by Michael</a>
-                    </div>
-                </div>
-                <div class="contact-item">
-                    <span class="contact-icon">📷</span>
-                    <div>
-                        <h4>Instagram</h4>
-                        <a href="https://instagram.com/iaflowbymichael" target="_blank">@iaflowbymichael</a>
-                    </div>
-                </div>
-                <div class="contact-item">
-                    <span class="contact-icon">💼</span>
-                    <div>
-                        <h4>LinkedIn</h4>
-                        <a href="https://linkedin.com/in/kouassi-michael-nguessan" target="_blank">Kouassi Michael N'GUESSAN</a>
-                    </div>
-                </div>
+            <h2 class="section-title">Restons Connectés</h2>
+            <p class="contact-intro">
+                Pour toute question ou pour en savoir plus sur IAflow, n'hésitez pas à me contacter via les réseaux sociaux ou par e-mail. Mon chatbot est également là pour répondre à vos premières questions.
+            </p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/IAflowbyMichael" target="_blank" aria-label="Facebook"><img src="assets/images/facebook-icon.svg" alt="Facebook"></a>
+                <a href="https://www.instagram.com/iaflowbymichael" target="_blank" aria-label="Instagram"><img src="assets/images/instagram-icon.svg" alt="Instagram"></a>
+                <a href="https://www.linkedin.com/in/KouassiMichaelNGUESSAN" target="_blank" aria-label="LinkedIn"><img src="assets/images/linkedin-icon.svg" alt="LinkedIn"></a>
+                <a href="mailto:iaflow.michael@gmail.com" aria-label="Email"><img src="assets/images/gmail-icon.svg" alt="Gmail"></a>
             </div>
         </div>
     </section>
@@ -200,9 +122,9 @@
     <!-- Join Form Modal -->
     <div id="joinModal" class="modal">
         <div class="modal-content">
-            <span class="close" onclick="closeJoinForm()">&times;</span>
-            <h2>Rejoindre la Communauté IAflow</h2>
-            <form id="joinForm" onsubmit="submitJoinForm(event)">
+            <span class="close-button">&times;</span>
+            <h2>Diagnostiquez votre Potentiel IA</h2>
+            <form id="joinForm">
                 <div class="form-group">
                     <label for="firstName">Prénom *</label>
                     <input type="text" id="firstName" name="firstName" required>
@@ -220,8 +142,16 @@
                     <input type="tel" id="phone" name="phone" required>
                 </div>
                 <div class="form-group">
-                    <label for="objective">Votre objectif / besoin *</label>
-                    <textarea id="objective" name="objective" rows="3" required placeholder="Décrivez ce que vous cherchez à accomplir..."></textarea>
+                    <label for="objective">Votre objectif principal avec l'IA (méthode N-E-U-R-A-L) *</label>
+                    <select id="objective" name="objective" required>
+                        <option value="">Sélectionnez votre objectif</option>
+                        <option value="Notifier">Notifier (Automatiser la communication)</option>
+                        <option value="Engager">Engager (Améliorer l'interaction client)</option>
+                        <option value="Unifier">Unifier (Intégrer vos outils et données)</option>
+                        <option value="Rentabiliser">Rentabiliser (Optimiser les ventes et revenus)</option>
+                        <option value="Automatiser">Automatiser (Libérer du temps sur les tâches répétitives)</option>
+                        <option value="Learner">Learner (Apprendre et se former à l'IA)</option>
+                    </select>
                 </div>
                 <div class="form-group">
                     <label for="source">Comment avez-vous entendu parler de nous ? *</label>
@@ -235,41 +165,21 @@
                     </select>
                 </div>
                 <button type="submit" class="btn btn-primary btn-full">
-                    Rejoindre la Communauté
+                    Recevoir ma Feuille de Route & Rejoindre
                 </button>
             </form>
-        </div>
-    </div>
-
-    <!-- Chatbot -->
-    <div id="chatbot" class="chatbot">
-        <div class="chatbot-header" onclick="toggleChatbot()">
-            <span class="chatbot-title">💬 Assistant IAflow</span>
-            <span class="chatbot-toggle">−</span>
-        </div>
-        <div class="chatbot-body">
-            <div id="chatMessages" class="chat-messages">
-                <div class="message bot-message">
-                    Salut ! Je suis l'assistant IA de IAflow by Michael. Comment puis-je t'aider aujourd'hui ? 🚀
-                </div>
-            </div>
-            <div class="chat-input-container">
-                <input type="text" id="chatInput" placeholder="Tapez votre message..." onkeypress="handleChatKeyPress(event)">
-                <button onclick="sendMessage()" class="chat-send-btn">Envoyer</button>
-            </div>
         </div>
     </div>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2024 IAflow by Michael. Tous droits réservés.</p>
-            <p>Entrepreneur ivoirien passionné par l'IA et l'automatisation business.</p>
+            <p>&copy; 2025 IAflow by Michael. Tous droits réservés.</p>
         </div>
     </footer>
 
     <!-- JavaScript -->
-    <script src="script.js"></script>
+    <script src="assets/js/script.js"></script>
 </body>
 </html>
 
